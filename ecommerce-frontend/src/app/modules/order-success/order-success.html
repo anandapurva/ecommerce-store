@@ -1,0 +1,17 @@
+<div *ngIf="order">
+
+  <h2>🎉 Order Placed Successfully!</h2>
+
+  <p><b>Order ID:</b> {{order.id}}</p>
+
+  <p><b>Total:</b> ₹{{order.total_amount}}</p>
+
+  <p><b>Status:</b> {{order.status}}</p>
+
+  <p><b>Payment:</b> {{order.payment_status}}</p>
+
+  <p *ngIf="order.payment_id">
+    <b>Payment ID:</b> {{order.payment_id}}
+  </p>
+
+</div>

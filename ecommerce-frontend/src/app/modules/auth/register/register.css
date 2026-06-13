@@ -1,0 +1,67 @@
+/* FULL PAGE CENTER */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: #f3f3f3;
+}
+
+/* CARD */
+.register-card {
+  width: 350px;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* TITLE */
+.register-card h2 {
+  margin-bottom: 20px;
+}
+
+/* LABEL */
+.register-card label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* INPUT */
+.register-card input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* BUTTON (Amazon style) */
+.register-card button {
+  width: 100%;
+  padding: 10px;
+  background: #ffd814;
+  border: 1px solid #fcd200;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.register-card button:hover {
+  background: #f7ca00;
+}
+
+/* LOGIN LINK */
+.login-link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #007185;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}

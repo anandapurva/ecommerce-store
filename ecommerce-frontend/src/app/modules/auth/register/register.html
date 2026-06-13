@@ -1,0 +1,25 @@
+<div class="register-container">
+
+  <div class="register-card">
+
+    <h2>Create Account</h2>
+
+    <label>Name</label>
+    <input type="text" [(ngModel)]="name" placeholder="Enter your name">
+
+    <label>Email</label>
+    <input type="email" [(ngModel)]="email" placeholder="Enter your email">
+
+    <label>Password</label>
+    <input type="password" [(ngModel)]="password" placeholder="Enter password">
+
+    <button (click)="register()">Create Account</button>
+
+    <p class="login-link">
+      Already have an account?
+      <a routerLink="/login">Sign in</a>
+    </p>
+
+  </div>
+
+</div>

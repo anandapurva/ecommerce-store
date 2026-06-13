@@ -1,0 +1,121 @@
+/* FULL PAGE CENTER */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: #f3f3f3;
+}
+
+/* CARD */
+.login-card {
+  width: 350px;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* TITLE */
+.login-card h2 {
+  margin-bottom: 20px;
+}
+
+/* LABEL */
+.login-card label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* INPUT */
+.login-card input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* BUTTON */
+.login-card button {
+  width: 100%;
+  padding: 10px;
+  background: #ffd814;
+  border: 1px solid #fcd200;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-card button:hover {
+  background: #f7ca00;
+}
+
+
+/* REGISTER LINK */
+.register-link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.register-link a {
+  color: #007185;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+.password-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px; /* ✅ SAME AS INPUT */
+  margin: 8px 0 15px 0; 
+  background: white;
+}
+
+.password-wrapper input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0;
+  margin: 0;
+  font-size: 16px;
+}
+
+/* ICON */
+.toggle {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  color: #555;
+}
+
+.toggle:hover {
+  color: #000;
+}
+
+/* material icon size */
+.material-icons {
+  font-size: 20px;
+}
+
+/* RED BORDER */
+.error {
+  border-color: red !important;
+}
+
+/* ERROR TEXT */
+.error-text {
+  color: red;
+  font-size: 12px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+
+
+

@@ -1,0 +1,31 @@
+<h2>🧾 Checkout</h2>
+
+<div *ngIf="cartItems.length === 0">
+  <p>Your cart is empty</p>
+</div>
+
+<div *ngFor="let item of cartItems" class="checkout-item">
+  <h3>{{item.name}}</h3>
+  <p>₹{{item.price}} × {{item.quantity}}</p>
+</div>
+
+<hr>
+
+<h3>Total: ₹{{total}}</h3>
+
+<hr>
+
+<h3>Shipping Address</h3>
+<textarea [(ngModel)]="address" placeholder="Enter your address"></textarea>
+
+<h3>Payment Method</h3>
+
+<select [(ngModel)]="paymentMethod">
+  <option value="COD">Cash on Delivery</option>
+  <option value="ONLINE">Online Payment</option>
+</select>
+
+<br><br>
+<button (click)="placeOrder()" [disabled]="isLoading">
+  {{ isLoading ? 'Processing...' : 'Place Order' }}
+</button>

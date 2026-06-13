@@ -1,0 +1,41 @@
+
+<!-- BANNER SLIDER -->
+<div class="banner">
+  <img [src]="banners[currentBanner]" alt="banner">
+</div>
+
+<!-- CATEGORIES -->
+<section class="categories">
+
+  <div 
+    class="cat-card" 
+    *ngFor="let c of categories"
+    (click)="selectedCategory = c.name"
+    [class.active]="selectedCategory === c.name"
+  >
+    <div class="icon">{{c.icon}}</div>
+    <p>{{c.name}}</p>
+  </div>
+
+</section>
+
+
+<!-- PRODUCTS -->
+<section class="products">
+  <h2 class="section-title">
+  🔥 Top Deals
+  </h2>
+
+  <div class="product-grid">
+    <div class="card" *ngFor="let p of products">
+      <img src="assets/nike.jpg" alt="product">
+
+      <h3>{{p.name}}</h3>
+      <p>₹{{p.price}}</p>
+
+      <button (click)="addToCart(p)">Add to Cart</button>
+
+    </div>
+  </div>
+  
+</section>

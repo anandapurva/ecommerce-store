@@ -1,0 +1,36 @@
+<div class="admin-container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+
+    <h2>🛠 Admin</h2>
+
+    <a routerLink="/admin/products"
+       routerLinkActive="active">
+      📦 Products
+    </a>
+
+    <a routerLink="/admin/orders"
+       routerLinkActive="active">
+      📋 Orders
+    </a>
+
+    <a routerLink="/admin/users"
+       routerLinkActive="active">
+      👥 Users
+    </a>
+
+  </aside>
+
+  <!-- Main Content -->
+  <div class="content">
+
+    <div class="topbar">
+      <h1>Admin Dashboard</h1>
+    </div>
+
+    <router-outlet></router-outlet>
+
+  </div>
+
+</div>

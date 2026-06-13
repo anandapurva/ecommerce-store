@@ -1,0 +1,33 @@
+<div class="page-header">
+  <h2>👥 User Management</h2>
+</div>
+
+<div class="users-table">
+
+  <table>
+
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let user of users">
+
+        <td>{{user.id}}</td>
+        <td>{{user.name}}</td>
+        <td>{{user.email}}</td>
+        <td>{{user.role}}</td>
+
+      </tr>
+
+    </tbody>
+
+  </table>
+
+</div>

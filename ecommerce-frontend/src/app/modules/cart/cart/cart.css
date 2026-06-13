@@ -1,0 +1,9 @@
+.cart-item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.qty-controls button {
+  margin: 5px;
+}

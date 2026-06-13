@@ -1,0 +1,64 @@
+<h2>📦 My Orders</h2>
+
+<div *ngIf="orders.length === 0">
+  <p>No orders yet</p>
+</div>
+
+<div *ngFor="let order of orders" class="order-card">
+
+  <h3>Order #{{order.id}}</h3>
+
+  <p>Status: <b>{{order.status}}</b></p>
+  <p>
+  Payment: 
+  <span *ngIf="order.payment_status === 'PAID'">
+  ✅ Paid
+</span>
+
+<span *ngIf="order.payment_status === 'PENDING'">
+  ⏳ Pending
+</span>
+
+<span *ngIf="order.payment_status === 'REFUNDED'">
+  💸 Refunded
+</span>
+
+<span *ngIf="order.payment_status === 'FAILED'">
+  ❌ Failed
+</span>
+</p>
+
+  <p>Total: ₹{{order.total_amount}}</p>
+
+  <p>Date: {{order.created_at | date}}</p>
+
+  <hr>
+
+  <div *ngFor="let item of order.items" class="order-item">
+    <p>{{item.name}} × {{item.quantity}}</p>
+  </div>
+
+  <button 
+  *ngIf="order.status === 'PLACED'"
+  (click)="cancelOrder(order.id)">
+  Cancel Order
+</button>
+
+<button 
+  *ngIf="order.status === 'DELIVERED' && !order.return_status"
+  (click)="requestReturn(order.id)">
+  Return Order
+</button>
+
+<p *ngIf="order.return_status === 'REQUESTED'">
+  🔄 Return Requested
+</p>
+
+<p *ngIf="order.return_status === 'APPROVED'">
+  ✅ Return Approved
+</p>
+
+<p *ngIf="order.return_status === 'REJECTED'">
+  ❌ Return Rejected
+</p>
+</div>

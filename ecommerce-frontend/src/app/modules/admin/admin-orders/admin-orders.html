@@ -1,0 +1,78 @@
+<div class="page-header">
+  <h2>📋 Order Management</h2>
+</div>
+
+<div *ngIf="orders.length === 0" class="empty-state">
+  No orders found
+</div>
+
+<div
+  *ngFor="let order of orders; trackBy: trackById"
+  class="order-card">
+
+  <div class="order-header">
+    <h3>Order #{{ order.id }}</h3>
+
+    <span
+      class="status"
+      [ngClass]="order.status.toLowerCase()">
+      {{ order.status }}
+    </span>
+  </div>
+
+  <div class="order-body">
+
+    <p>
+      <strong>User ID:</strong>
+      {{ order.user_id }}
+    </p>
+
+    <p>
+      <strong>Total:</strong>
+      ₹{{ order.total_amount }}
+    </p>
+
+    <p>
+      <strong>Return Status:</strong>
+      {{ order.return_status || 'None' }}
+    </p>
+
+  </div>
+
+  <div class="actions">
+
+    <!-- Mark Shipped -->
+    <button
+      *ngIf="order.status === 'PLACED'"
+      class="ship-btn"
+      (click)="updateStatus(order.id, 'SHIPPED')">
+      🚚 Mark Shipped
+    </button>
+
+    <!-- Mark Delivered -->
+    <button
+      *ngIf="order.status === 'SHIPPED'"
+      class="deliver-btn"
+      (click)="updateStatus(order.id, 'DELIVERED')">
+      ✅ Mark Delivered
+    </button>
+
+    <!-- Approve Return -->
+    <button
+      *ngIf="order.status === 'RETURN_REQUESTED'"
+      class="approve-btn"
+      (click)="handleReturn(order.id, 'APPROVED')">
+      ✔ Approve Return
+    </button>
+
+    <!-- Reject Return -->
+    <button
+      *ngIf="order.status === 'RETURN_REQUESTED'"
+      class="reject-btn"
+      (click)="handleReturn(order.id, 'REJECTED')">
+      ✖ Reject Return
+    </button>
+
+  </div>
+
+</div>

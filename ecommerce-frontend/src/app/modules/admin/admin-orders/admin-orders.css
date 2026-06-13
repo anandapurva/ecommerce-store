@@ -1,0 +1,89 @@
+.page-header {
+  margin-bottom: 20px;
+}
+
+.empty-state {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.order-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 15px;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.status.placed {
+  background: #fff3cd;
+}
+
+.status.shipped {
+  background: #cfe2ff;
+}
+
+.status.delivered {
+  background: #d1e7dd;
+}
+
+.status.return_requested {
+  background: #f8d7da;
+}
+
+.order-body p {
+  margin: 8px 0;
+}
+
+.actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.ship-btn,
+.deliver-btn,
+.approve-btn,
+.reject-btn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.ship-btn {
+  background: #0d6efd;
+  color: white;
+}
+
+.deliver-btn {
+  background: #198754;
+  color: white;
+}
+
+.approve-btn {
+  background: #198754;
+  color: white;
+}
+
+.reject-btn {
+  background: #dc3545;
+  color: white;
+}

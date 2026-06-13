@@ -1,0 +1,54 @@
+<header class="navbar">
+
+  <!-- LEFT -->
+  <div class="nav-left">
+    <h2 routerLink="/">🛍 MyShop</h2>
+  </div>
+
+  <!-- CENTER -->
+  <div class="nav-center">
+    <input type="text" placeholder="Search products...">
+  </div>
+
+  <!-- RIGHT -->
+  <div class="nav-right">
+
+    <a routerLink="/products">Products</a>
+    <a routerLink="/cart" class="cart-link">
+  🛒Cart
+  <span class="badge" *ngIf="cartCount > 0">
+    {{cartCount}}
+  </span>
+</a>
+    <a routerLink="/orders">Orders</a>
+
+    <!-- PROFILE -->
+    <div class="profile" (click)="toggleDropdown()">
+
+  <span *ngIf="isLoggedIn()">
+    👋 {{ getUser()?.name || 'User' }}
+  </span>
+
+  <span *ngIf="!isLoggedIn()">
+    👤
+  </span>
+
+  <div class="dropdown" *ngIf="showDropdown">
+
+    <button *ngIf="!isLoggedIn()" routerLink="/login">
+      Login
+    </button>
+
+    <button *ngIf="isLoggedIn()" (click)="logout()">
+      Logout
+    </button>
+
+  </div>
+
+</div>
+
+  </div>
+
+</header>
+<!-- 🔥 MUST BE HERE -->
+<router-outlet></router-outlet>

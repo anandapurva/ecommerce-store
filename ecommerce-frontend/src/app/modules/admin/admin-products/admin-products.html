@@ -1,0 +1,91 @@
+<div class="page-header">
+  <h2>📦 Product Management</h2>
+</div>
+
+<div class="product-form">
+
+  <input
+  name="Product Name"
+    type="text"
+    [(ngModel)]="name"
+    placeholder="Product Name">
+
+  <textarea
+    [(ngModel)]="description"
+    placeholder="Description">
+  </textarea>
+
+  <input
+  name="price"
+    type="number"
+    [(ngModel)]="price"
+    placeholder="Price">
+
+  <input
+    type="number"
+    [(ngModel)]="stock"
+    placeholder="Stock">
+
+  <select [(ngModel)]="category">
+    <option value="">Select Category</option>
+    <option value="Men">Men</option>
+    <option value="Women">Women</option>
+    <option value="Electronics">Electronics</option>
+    <option value="Accessories">Accessories</option>
+  </select>
+
+  <input
+    type="file"
+    (change)="onFileSelected($event)">
+
+  <button (click)="addProduct()">
+    Add Product
+  </button>
+
+</div>
+
+<div class="products-table">
+
+  <table>
+
+    <thead>
+      <tr>
+        <th>Image</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Stock</th>
+        <th>Category</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let product of products">
+
+        <td>
+          <img
+            [src]="'http://localhost:5000' + product.image"
+            width="60">
+        </td>
+
+        <td>{{product.name}}</td>
+        <td>₹{{product.price}}</td>
+        <td>{{product.stock}}</td>
+        <td>{{product.category}}</td>
+
+        <td>
+          <button
+            class="delete-btn"
+            (click)="deleteProduct(product.id)">
+            Delete
+          </button>
+        </td>
+
+      </tr>
+
+    </tbody>
+
+  </table>
+
+</div>

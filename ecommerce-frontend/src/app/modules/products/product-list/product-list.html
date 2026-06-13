@@ -1,0 +1,39 @@
+<h2 class="page-title">Products</h2>
+
+<p>Total Products: {{products.length}}</p>
+
+<div class="products-container">
+
+  <div class="product-card" *ngFor="let product of products">
+
+    <div class="image-container">
+      <img src="assets/nike.jpg" alt="product">
+    </div>
+
+    <div class="product-info">
+
+      <h3 class="product-title">
+        {{product.name}}
+      </h3>
+
+      <p class="product-description">
+        {{product.description}}
+      </p>
+
+      <div class="product-bottom">
+
+        <span class="price">
+          ₹{{product.price}}
+        </span>
+
+        <button class="cart-btn" (click)="addToCart(product)">
+            Add to Cart
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
